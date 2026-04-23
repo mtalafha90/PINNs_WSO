@@ -1,0 +1,43 @@
+Running: TQ+LQ
+2008-12-17 00:00:00
+2008-12-17 00:00:00
+[get_wso_constraints] data/24 → Nt=148 (used 148), Nlat=91, total points=9028
+Warning: 200 points required, but 210 points sampled.
+Compiling model...
+Building feed-forward neural network...
+'build' took 0.043338 s
+
+'compile' took 0.559302 s
+
+Training model...
+
+Step      Train loss                                  Test loss                                   Test metric
+0         [9.49e+03, 1.35e+01, 1.65e-01, 4.44e+04]    [2.27e+00, 1.35e+01, 1.65e-01, 4.44e+04]    []  
+1000      [1.04e+01, 1.39e+01, 1.02e+00, 4.36e+04]    [1.17e+00, 1.39e+01, 1.02e+00, 4.36e+04]    []  
+2000      [1.33e+02, 1.42e+01, 4.07e+01, 4.06e+04]    [8.14e+01, 1.42e+01, 4.07e+01, 4.06e+04]    []  
+
+Best model at step 2000:
+  train loss: 4.08e+04
+  test loss: 4.07e+04
+  test metric: []
+
+'train' took 26.649837 s
+
+Compiling model...
+'compile' took 0.377078 s
+
+Training model...
+
+Step      Train loss                                  Test loss                                   Test metric
+2000      [6.65e+01, 1.42e+01, 2.04e+01, 1.62e+04]    [4.07e+01, 1.42e+01, 2.04e+01, 1.62e+04]    []  
+2017      [6.65e+01, 1.42e+01, 2.04e+01, 1.62e+04]    [4.07e+01, 1.42e+01, 2.04e+01, 1.62e+04]    []  
+
+Best model at step 2000:
+  train loss: 1.63e+04
+  test loss: 1.63e+04
+  test metric: []
+
+'train' took 0.703100 s
+
+2008-12-17 00:00:00
+Summary: {'TQ+LQ': {'dipole_peak_1e22': 145430356825.60977, 'polar_mean_range_G': [-0.17609618604183197, 0.665274977684021]}}
